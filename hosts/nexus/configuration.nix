@@ -10,15 +10,17 @@
       udev
       appimage
       udiskie
-      desktop
-      packages
+      #desktop
+      #packages
       fastfetch
-      alacritty
-      gaming
+      #alacritty
+      #gaming
       git
       jujutsu
-      mullvad
-      obs
+      #mullvad
+      #obs
+      #davinci
+      #vm
       fish
     ];
   }; 
