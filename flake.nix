@@ -1,63 +1,43 @@
-  
-  # ====== NathOS 2.0 ====== #
-
+   # ====== NathOS 3.0 ====== #
 {
-  description = "NathOS 2.0";
+  description = "NathOS 3.0 :D";
 
   inputs = {
 
     # ====== Nixpkgs Official Channels ====== #
-    nixpkgs.url = "nixpkgs/nixos-26.05";
-    nixpkgs-unstable.url = "nixpkgs/nixos-unstable";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
+    nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
     # nixpkgs-old.url = "nixpkgs/nixos-25.11";
     # nixpkgs-master.url = "nixpkgs/master";
-     
-     
-    # ====== Dendritic ====== #
-    flake-parts.url = "github:hercules-ci/flake-parts";
-    import-tree.url= "github:vic/import-tree";
-
-
-    # ====== Disko & Preservation ====== 
+    
+ 
+    # ====== Disko & Preservation ====== #
     disko = {
       url = "github:nix-community/disko";
-      inputs.nixpkgs.follows = "nixpkgs";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
-    preservation.url = "github:nix-community/preservation";
+    preservation.url = "github:nix-community/preservation";     
+    
 
-
-    # ====== Home-Manager ====== # 
-    home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    # ====== Dendritic Trinity ====== #
+    flake-parts.url = "github:hercules-ci/flake-parts";
+    import-tree.url= "github:vic/import-tree";
+    wrappers.url = "github:BirdeeHub/nix-wrapper-modules";
 
        
-    # ====== Additional Inputs ====== #
-    #fluxer-nix.url = "github:ardishko/fluxer-nix";
+    # ====== Packages ====== #
+    davinci.url = "git+https://git.voidarc.co.uk/voidarc/nixos.davinci"; 
     helium = {
       url = "github:AlvaroParker/helium-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-     
-     # ====== Spot-X Bash ======
-     #oskars-dotfiles = { 
-     #  url = "github:oskardotglobal/.dotfiles/nix";
-     #  inputs.nixpkgs.follows = "nixpkgs";
-     #};
-     
-     #nixos-hardware = {
-     # url = "github:NixOS/nixos-hardware";
-     # inputs.nixpkgs.follows = "nixpkgs";
-     #};
   };
-
-  # ====== Variables ======
+   
+  # ====== Recursive Nix File Import ====== # 
   outputs = inputs: let
     inherit (inputs.nixpkgs) lib;
     inherit (lib.fileset) toList fileFilter;
 
-    # ====== Recursive Nix File Import ====== # 
     isNixModule = file:
       file.hasExt "nix"
       && file.name != "flake.nix"
