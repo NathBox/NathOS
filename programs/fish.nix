@@ -9,12 +9,26 @@
         ls = "eza --icons";
         update = "nh os switch --update /home/nath/NathOS/";
         rebuild = "nh os switch /home/nath/NathOS/";
+        jjc = "jj commit -m";
+        jjb = "jj bookmark set main -r @-";
+        jjh = "jj git push --bookmark main"
       };
 
       configFile.content = ''
         if status is-interactive
           ${pkgs.fastfetch}/bin/fastfetch
         end
+        
+        function jjf
+            jj git fetch
+            and jj rebase -d main@origin
+        end
+        
+        function jjj
+            jj bookmark set main -r @-
+            and jj git push --bookmark main
+        end
+
       '';
     };
   };
