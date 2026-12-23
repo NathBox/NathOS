@@ -32,7 +32,13 @@
       xremap
       file-roller
       kdePackages.filelight
-
+      
+      # wayland hyprland
+      grim
+      slurp
+      adwaita-icon-theme
+      hyprcursor
+      
       #Media
       mpv
      # vlc
@@ -45,6 +51,7 @@
       pear-desktop
       #jellyfin-media-player
       #jellyfin-mpv-shim
+      qimgv
 
       #Audio and Bluetooth
       pavucontrol
@@ -57,25 +64,22 @@
       libreoffice
       #anki-bin
       ifuse
-      xdg-user-dirs
+      #xdg-user-dirs
 
 
       # ====== AI Shit ======
       #lmstudio
       #kdePackages.kdenlive
-      python312
-      python312Packages.pip
+     # python312
+     # python312Packages.pip
       #openai-whisper
-      #vesktop
       inputs'.helium.packages.default
       #davinci-resolve-studio-cracked
-     # mullvad-vpn
     ])
 
     ++
 
     (with pkgs-unstable; [
-    #mullvad-vpn
     vesktop
     fluxer-bin
     ]);
