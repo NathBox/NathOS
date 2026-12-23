@@ -19,7 +19,7 @@
       jujutsu
       mullvad
       obs
-      #davinci
+      davinci
       #vm
       fish
     ];

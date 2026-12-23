@@ -8,7 +8,7 @@
         enable32Bit = true;
         package = pkgs-unstable.mesa;
         extraPackages = with pkgs; [
-         # rocmPackages.clr.icd #uncheck for davinci if flake doesnt provide
+          rocmPackages.clr.icd #uncheck for davinci if flake doesnt provide
         ];
       };
     amdgpu = {
