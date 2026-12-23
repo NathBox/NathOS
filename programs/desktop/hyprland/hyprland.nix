@@ -22,7 +22,7 @@
         inherit pkgs;
         package = base;
         flags = {
-          "--config" = "${hyprlandConfig}./hyprland.lua";
+          "--config" = "${hyprlandConfig}/hyprland.lua";
         };
   
         passthru = base.passthru or { };

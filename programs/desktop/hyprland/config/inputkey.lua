@@ -7,7 +7,7 @@
 
 local terminal = "alacritty"
 local fileManager = "thunar"
-local menu = "noctalia-shell ipc call launcher toggle"
+local menu = "noctalia msg panel-toggle launcher"
 
 --############
 --## INPUT ###
@@ -28,7 +28,7 @@ hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd("helium"))
 hl.bind(mainMod .. " + U", hl.dsp.exec_cmd("qimgv ~/Pictures/black.jpg"))
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen())
-hl.bind(mainMod .. " + code:49", hl.dsp.exec_cmd("noctalia-shell ipc call controlCenter toggle"))
+hl.bind(mainMod .. " + code:49", hl.dsp.exec_cmd("noctalia msg panel-toggle launcher"))
 
 hl.bind("CTRL + SHIFT + ESCAPE", hl.dsp.exec_cmd("[float] alacritty -e btop"))
 

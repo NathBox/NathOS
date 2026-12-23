@@ -10,15 +10,15 @@
       udev
       appimage
       udiskie
-      #desktop
-      #packages
+      desktop
+      packages
       fastfetch
-      #alacritty
-      #gaming
+      alacritty
+      gaming
       git
       jujutsu
-      #mullvad
-      #obs
+      mullvad
+      obs
       #davinci
       #vm
       fish
@@ -56,8 +56,8 @@
     # ====== Nexus Users ====== #
     users.users.nath = {
       isNormalUser = true;
-      initialPassword = "asdf";
-      #hashedPasswordFile = "/persistent/passwd"; # makes password file, use mkpasswd -m yescrypt > /persistent/passwd
+     # initialPassword = "asdf";
+      hashedPasswordFile = "/persistent/passwd"; # makes password file, use mkpasswd -m yescrypt > /persistent/passwd
       extraGroups = [ "wheel" "input" "networkmanager" ]; 
     };
     users.mutableUsers = true; # Makes sure passwords can be changed imperatively

@@ -11,7 +11,7 @@
         rebuild = "nh os switch /home/nath/NathOS/";
         jjc = "jj commit -m";
         jjb = "jj bookmark set main -r @-";
-        jjh = "jj git push --bookmark main"
+        jjh = "jj git push --bookmark main";
       };
 
       configFile.content = ''

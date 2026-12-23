@@ -32,7 +32,7 @@
            "/etc/ssh"
            "/var/lib/bluetooth"
            "/var/log"
-           "/home"
+           #"/home"
            {
            directory = "/var/lib/nixos";
            inInitrd = true;
@@ -46,6 +46,7 @@
              how = "symlink";    
              configureParent = true;
            }
+          #"passwd"
          ];
          
         # {
@@ -57,17 +58,16 @@
         # } 
          
       # Preserve user files
-     #  users.nath = {
-     #    commonMountOptions = [
-     #      "x-gvfs-hide"
-     #    ];
+       users.nath = {
+         commonMountOptions = [
+           "x-gvfs-hide"
+         ];
          
-     #    directories = [
-     #    ];
+         directories = [ "." ];
       
      #   files = [
      #  ];
-     #};
+     };
        };
     };
   };
