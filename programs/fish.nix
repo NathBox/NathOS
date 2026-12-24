@@ -26,7 +26,7 @@
         
         function jjj
             jj commit -m "NathOS 3.0"
-            jj bookmark set main -r @-
+            and jj bookmark set main -r @-
             and jj git push --bookmark main
         end
 
