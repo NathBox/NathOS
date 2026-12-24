@@ -1,7 +1,7 @@
-{ inputs, moduleWithSystem, ... }: {
+{ inputs, self, moduleWithSystem, ... }: {
   
   # ====== Fish Shell ====== #
-  perSystem = { pkgs, ... }: {
+  perSystem = { pkgs, self', ... }: {
     packages.fish = inputs.wrappers.wrappers.fish.wrap {
       inherit pkgs;
 
@@ -16,7 +16,7 @@
 
       configFile.content = ''
         if status is-interactive
-          ${pkgs.fastfetch}/bin/fastfetch
+          ${self'.packages.fastfetch}/bin/fastfetch
         end
         
         function jjf

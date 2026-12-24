@@ -9,7 +9,7 @@
     packages.fastfetch = inputs.wrappers.wrappers.fastfetch.wrap {
         inherit pkgs;
         settings = {
-          flags."--config" = "./config.jsonc";
+          flags."--config" = "${./config.jsonc}";
         };
       };
 
