@@ -18,7 +18,7 @@
       unrar
       zip
       fd
-      runapp
+      #runapp
       #asciiquarium
       btop
       caligula # etcher alternative
@@ -34,8 +34,8 @@
       kdePackages.filelight
       
       # wayland hyprland
-      grim
-      slurp
+      #grim
+      #slurp
       adwaita-icon-theme
       hyprcursor
       

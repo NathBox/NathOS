@@ -1,5 +1,5 @@
 
-
+-- something important
 hl.window_rule({
     match = {
         class = ".*",
@@ -43,7 +43,6 @@ hl.window_rule({
     size = "600 400",
 })
 
---#windowrule = float,^(.blueman-manager-wrapped)$
 
 --# Pavu Control
 hl.window_rule({
@@ -80,7 +79,6 @@ hl.window_rule({
     workspace = "2",
 })
 
---#windowrulev2 = stayfocused,class:^(steam)$,title:^(Friends List)$
 hl.window_rule({
     match = {
         class = "title:^(.*Steam.*)$",
@@ -88,13 +86,11 @@ hl.window_rule({
     workspace = "2 silent",
 })
 
---#windowrulev2 = stayfocused,title:^()$,class:^(steam)$
---#windowrulev2 = minsize 1 1,title:^()$,class:^(steam)$
 
 --# Fluxer
 hl.window_rule({
     match = {
-        class = "^(app.fluxer.FluxerDesktopCanary)$",
+        class = "^(app.fluxer.FluxerDesktop)$",
     },
     workspace = "3",
     workspace = "3 silent",
@@ -102,16 +98,7 @@ hl.window_rule({
     size = "1500 1000",
 })
 
---# Spotify
-hl.window_rule({
-    match = {
-        class = "^(Spotify)$",
-    },
-    float = true,
-    size = "1200 900",
-    workspace = "3 silent",
-})
-
+-- Pear-Desktop YT Music
 hl.window_rule({
     match = {
         class = "^(com.github.th_ch.youtube_music)$",
@@ -147,11 +134,6 @@ hl.window_rule({
 })
 
 
-
-
---# Kdenlive
---#windowrulev2 = fullscreen, class:^(org.kde.kdenlive)$
-
 --# Workspace Rules
 hl.workspace_rule({
     workspace = "1",
@@ -173,4 +155,9 @@ hl.workspace_rule({
     monitor = "HDMI-A-1",
 })
 
-
+-- Noctalia 
+hl.window_rule({
+    match = { class = "dev.noctalia.Noctalia" },
+    float = true,
+    size = "monitor_w*0.5625 monitor_h*0.85",
+})

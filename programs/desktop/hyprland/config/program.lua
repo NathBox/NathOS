@@ -22,8 +22,6 @@ hl.env("GDK_SCALE", "1.1")
 
 hl.on("hyprland.start", function()
     hl.exec_cmd("noctalia")
-    hl.exec_cmd("dunst")
-   -- hl.exec_cmd("steam")
     hl.exec_cmd("xremap ~/NathOS/programs/desktop/hyprland/config/homeprint.yml --device '2.4G Wireless Keyboard'")
 end)
 
