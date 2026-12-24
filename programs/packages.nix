@@ -25,14 +25,15 @@
       yt-dlp
       #wev
       #steamcmd
-      #nix-index
-      #comma
+      nix-index
+      comma
       ffmpeg_6
       #vkbasalt
       xremap
       file-roller
       kdePackages.filelight
-      
+      cava # audio capture for ncs plugin 
+ 
       # wayland hyprland
       #grim
       #slurp
