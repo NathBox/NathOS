@@ -24,7 +24,7 @@
         experimental-features = [ "nix-command" "flakes" ];
       };
     #  nixPath = ["nixpkgs=${inputs.nixpkgs}"];
-    #  optimise.automatic = true;
+      optimise.automatic = true;
     };
  
    _module.args = {
@@ -32,17 +32,4 @@
     inherit inputs';
       };
   });
-    #nixpkgs = {
-    #  config = {
-    #    allowUnfree = true;
-    #    packageOverrides = pkgs: {
-    #      pkgs-unstable = import inputs.nixpkgs-unstable {
-    #        config = {
-    #          allowUnfree = true;
-    #        };
-    #      };
-    #    };
-    #  };
-    #};
-  
 }

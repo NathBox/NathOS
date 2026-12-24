@@ -49,7 +49,7 @@
     # ====== CPU Scheduler ====== #
     services.scx-loader = {
       enable = true;
-      #package = "scx_lavd"; # specifices the scheduler package
+      config.default_sched = "scx_lavd"; # specifices the scheduler package
     };
 
 

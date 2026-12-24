@@ -52,6 +52,7 @@
       #jellyfin-media-player
       #jellyfin-mpv-shim
       qimgv
+      ddcutil
 
       #Audio and Bluetooth
       pavucontrol

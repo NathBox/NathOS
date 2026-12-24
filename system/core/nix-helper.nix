@@ -6,7 +6,7 @@
     enable = true; 
     clean = {
       enable = true;
-      extraArgs = "--keep-since 7d --keep 7";
+      extraArgs = "--keep-since 8d --keep 7";
     };
     flake = "/home/nath/NathOS";
   }; 
