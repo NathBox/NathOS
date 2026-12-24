@@ -1,14 +1,13 @@
 {  inputs, moduleWithSystem, ... }: {
-  flake.nixosModules.alacritty = moduleWithSystem ({self', ...}: { ... }: {
+  flake.nixosModules.alacritty = moduleWithSystem ({ self', ... }: { ... }: {
     environment.systemPackages = with self'.packages; [ alacritty ];
   });
 
-  perSystem = {pkgs, ...}: {
+  perSystem = { pkgs, ... }: {
     packages.alacritty = inputs.wrappers.wrappers.alacritty.wrap {
       inherit pkgs;
       settings = {
         font.size = 15;
-        
         window = {
           opacity = 0.9;
           position = {
@@ -20,7 +19,7 @@
             lines = 25;
           };
         };
-        general.import = ["./themes/nord.toml"];
+        general.import = ["${./themes/nord.toml}"];
       };
     };
   };
