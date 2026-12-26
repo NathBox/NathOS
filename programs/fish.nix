@@ -29,7 +29,6 @@
             and jj bookmark set main -r @-
             and jj git push --bookmark main
         end
-
       '';
     };
   };

@@ -30,9 +30,10 @@
          directories = [
            "/etc/nixos"
            "/etc/ssh"
+           "/etc/mullvad-vpn"
+           #"/var/cache/mullvad-vpn"
            "/var/lib/bluetooth"
            "/var/log"
-           #"/home"
            {
            directory = "/var/lib/nixos";
            inInitrd = true;
